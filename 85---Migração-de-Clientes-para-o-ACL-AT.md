@@ -197,13 +197,32 @@
 ![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/23016a03-8193-4389-8601-9bb054af9a10)
 
 
+![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/9e089c4a-3af3-472c-bdc2-7fb7d6ba3238)
 
 
 
+![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/79cf292e-2269-4495-8169-dfcc86f773ee)
+
+
+![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/1fd80ba2-2911-4bfc-a90f-e6d5ddd9ccb4)
 
 
 
+![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/38b98fef-6ad8-456d-b3b0-3459b2b468a4)
 
+
+
+![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/ba2e9141-bf7e-44ff-a991-7d6822d40364)
+
+
+
+![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/23202f0b-20f8-401a-b01c-f5e468245f28)
+
+
+*Após os anexos serem adicionados, devemos finalizar o projeto no endpoint (/api/finalizarprojeto?codigoProjeto={codigoProjeto})*
+
+
+![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/2d8e717a-b7f1-4102-a18a-d295f9b6c070)
 
 
 
