@@ -178,7 +178,7 @@
 
 ![image](https://github.com/rfarisil/85---Migra-o-de-Clientes-para-o-ACL-AT/assets/124386955/6b2807c2-836d-444d-9610-41ff281a2c13)
 
-## 1.7????
+## 1.7 Anexar arquivos 
 
 *Nesta etapa devemos anexar os arquivos (/api/arquivos/salvararquivo) solicitados na EF, conforme os prints*
 
